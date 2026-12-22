@@ -2,7 +2,7 @@
 
 AI-directed by Retch
 
-![Classic rounds in three areas](screenshots/classic_rounds.gif)
+![Picking commands while the enemies wait, then the round plays out](screenshots/classic_rounds.gif)
 
 A patch that turns the battles in **Final Fantasy IV Advance** (GBA) into classic, turn-based rounds, like the older Final Fantasy games.
 
