@@ -1,0 +1,8 @@
+USA, Australia ROM before                  CRC32 FEEEBDE4  SHA-256 fdc7a48c4cf22746bf13c9a953d92d92f73e76218d0173495d4692c3d6c91abd
+USA, Australia ROM after                   CRC32 4A1531A5  SHA-256 27fbfacaf73a955a6100f10020247fbbaa5a29c9aefe09bacc16f080e92c17a2
+FFIV_Adv_US_Classic_Rounds_v1.1.ips        CRC32 114B5DB2  SHA-256 e4de9ca7a919ab25b10873b12044708c3dd7d301566289fa209175c40f0833c0
+FFIV_Adv_US_Classic_Rounds_v1.1.zip        CRC32 CAFC1B7B  SHA-256 0b2a1c12e8200c60ec895d32415557ea3a8012bdaeeaa8f8984a111447b39f16
+Europe ROM before                          CRC32 27F2BC67  SHA-256 bfee8d0e3b4637ef269242de07bcac1369eba8ba9c0ff3892853b34933f755bf
+Europe ROM after                           CRC32 4649EDFB  SHA-256 1b7ba1dc4f4ec1a8b17930c0cf7b4cda91daa27d59066adc3e43fc4c20a01bdc
+FFIV_Adv_EU_Classic_Rounds_v1.1.ips        CRC32 CFD389D6  SHA-256 0d7398ca1c5e474abe5829dfa05922d60cf8cae678ad3e9d76c80e82de3a9a7c
+FFIV_Adv_EU_Classic_Rounds_v1.1.zip        CRC32 DC78FD5D  SHA-256 197360e174e41e4bd8b971baccb35f35421c1b0ad61d6aaf076b96a6ec719a55
