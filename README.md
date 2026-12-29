@@ -160,3 +160,7 @@ All of this was done by script in an emulator, with cheats to start battles and 
 ## Found a problem?
 
 If a battle ever stops moving or something feels off, please open an [issue](../../issues). Tell us which battle it was and what you picked that round.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
